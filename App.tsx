@@ -1,45 +1,35 @@
-/**
- * Sample React Native App
- * https://github.com/facebook/react-native
- *
- * @format
- */
-
-import { NewAppScreen } from '@react-native/new-app-screen';
-import { StatusBar, StyleSheet, useColorScheme, View } from 'react-native';
 import {
-  SafeAreaProvider,
-  useSafeAreaInsets,
-} from 'react-native-safe-area-context';
+  ActivityIndicator,
+  Button,
+  Image,
+  Text,
+  TouchableOpacity,
+  View,
+} from 'react-native';
+import styled from 'styled-components/native';
 
-function App() {
-  const isDarkMode = useColorScheme() === 'dark';
+const Card = styled.View`
+  background-color: #5100ffff
+  
+`;
 
+const App = () => {
   return (
-    <SafeAreaProvider>
-      <StatusBar barStyle={isDarkMode ? 'light-content' : 'dark-content'} />
-      <AppContent />
-    </SafeAreaProvider>
-  );
-}
-
-function AppContent() {
-  const safeAreaInsets = useSafeAreaInsets();
-
-  return (
-    <View style={styles.container}>
-      <NewAppScreen
-        templateFileName="App.tsx"
-        safeAreaInsets={safeAreaInsets}
-      />
+    <View>
+      <Text></Text>
+      <View
+        style={{
+          backgroundColor: '#c98888ff',
+          padding: '5%',
+          margin: '5%',
+          borderRadius: 15,
+        }}
+      >
+        <Text style={{ fontSize: 22 }}>한국공학대학교</Text>
+        <Text>2022148029</Text>
+      </View>
     </View>
   );
-}
-
-const styles = StyleSheet.create({
-  container: {
-    flex: 1,
-  },
-});
+};
 
 export default App;
